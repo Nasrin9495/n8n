@@ -24,7 +24,7 @@ services:
     envVars:
       - key: WEBHOOK_URL
         value: https://n8n-service-w6pb.onrender.com/
-      # Generates a base64-encoded key for
+       # Generates a base64-encoded key for
       # encrypting credentials in n8n
       #
       # Do not modify this value after it's generated!
